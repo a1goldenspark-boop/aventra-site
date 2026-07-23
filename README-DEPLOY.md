@@ -15,8 +15,8 @@ Static site for App Store Connect's required URLs (Privacy Policy, Support, Mark
 
 ## Before deploying — placeholders to fill
 
-1. **Support email** — `support@aventra.app` on `support.html` is a **placeholder pending CEO confirmation** (see the HTML comment on that page). Note the internal Data Retention policy uses `helpsupport.aventra@gmail.com`; pick one and use it everywhere.
-2. **Bracketed legal placeholders** on `privacy.html` and `terms.html`: `[EFFECTIVE_DATE]`, `[LAST_UPDATED_DATE]`, `[SUPPORT_EMAIL]`, `[COMPANY_LEGAL_NAME]`, `[MAILING_ADDRESS]`, `[CLOUD_BACKEND_PROVIDER]`, `[RETENTION_WINDOW]`, `[MONTHLY_PLAN]`, `[ANNUAL_PLAN]`, `[TRIAL_LENGTH]`, `[USD_25_OR_50]`, `[GOVERNING_LAW_STATE]`, and the dispute-resolution choice in Terms §14.
+1. **Support email** — `helpsupport.aventra@gmail.com` on `support.html` is a **placeholder pending CEO confirmation** (see the HTML comment on that page). Note the internal Data Retention policy uses `helpsupport.aventra@gmail.com`; pick one and use it everywhere.
+2. **Bracketed legal placeholders** on `privacy.html` and `terms.html`: `[EFFECTIVE_DATE]`, `[LAST_UPDATED_DATE]`, `helpsupport.aventra@gmail.com`, `[COMPANY_LEGAL_NAME]`, `[MAILING_ADDRESS]`, `[CLOUD_BACKEND_PROVIDER]`, `[RETENTION_WINDOW]`, `[MONTHLY_PLAN]`, `[ANNUAL_PLAN]`, `[TRIAL_LENGTH]`, `[USD_25_OR_50]`, `[GOVERNING_LAW_STATE]`, and the dispute-resolution choice in Terms §14.
 3. **Attorney review** — both legal pages carry a "Draft — pending legal review" footer flag. Per the source drafts, do not submit to App Store Connect until counsel approves; remove the flags after approval.
 
 ---
