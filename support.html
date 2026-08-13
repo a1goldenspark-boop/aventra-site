@@ -3,17 +3,36 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Support — Aventra</title>
-<meta name="description" content="Get help with Aventra — contact support and browse frequently asked questions.">
+<title>Support &amp; FAQ — Aventra</title>
+<meta name="description" content="Get help with Aventra: how bank linking works, managing your Aventra Plus subscription, deleting your data, and more. Contact us — we reply within 24 hours.">
+<!-- NOTE: canonical/OG/Twitter URLs below use the placeholder domain https://a1goldenspark-boop.github.io/aventra-site/
+     Update to the real deployed URL once live if the aventra.app domain isn't attached yet. See DEPLOY.md. -->
+<link rel="canonical" href="https://a1goldenspark-boop.github.io/aventra-site/support.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aventra">
+<meta property="og:title" content="Support &amp; FAQ — Aventra">
+<meta property="og:description" content="Get help with Aventra: bank linking, subscriptions, your data, and more. We reply within 24 hours.">
+<meta property="og:image" content="https://a1goldenspark-boop.github.io/aventra-site/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://a1goldenspark-boop.github.io/aventra-site/support.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Support &amp; FAQ — Aventra">
+<meta name="twitter:description" content="Get help with Aventra: bank linking, subscriptions, your data, and more. We reply within 24 hours.">
+<meta name="twitter:image" content="https://a1goldenspark-boop.github.io/aventra-site/og-image.png">
 <link rel="icon" type="image/png" href="icon.png">
-<link rel="stylesheet" href="styles.css?v=1">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
 
+<a class="skip-link" href="#main">Skip to content</a>
+
 <header class="site">
   <div class="wrap nav">
-    <a class="logo" href="index.html"><img src="icon.png" alt="Aventra app icon">Aventra</a>
-    <nav class="links">
+    <a class="logo" href="index.html"><img src="icon.png" alt="Aventra app icon" width="34" height="34">Aventra</a>
+    <nav class="links" aria-label="Primary">
       <a href="support.html">Support</a>
       <a href="privacy.html">Privacy</a>
       <a href="terms.html">Terms</a>
@@ -21,21 +40,20 @@
   </div>
 </header>
 
-<main class="prose wrap">
+<main id="main" class="prose wrap">
 
 <h1>Support</h1>
 <p class="meta">We're here to help. Most questions are answered below; for anything else, email us.</p>
 
 <!--
   CONFIRMED by CEO 2026-07-23: helpsupport.aventra@gmail.com is the canonical support address.
-  Brandon (CEO) must confirm the real support address before this page ships.
-  Note: the internal Data Retention & Deletion Policy currently uses helpsupport.aventra@gmail.com —
-  whichever address is chosen must match the Privacy Policy, Terms, and App Store Connect fields.
+  It must match the Privacy Policy, Terms, and the App Store Connect Support URL field.
 -->
 <div class="contact-card">
   <p><strong>Contact us</strong></p>
   <p><a class="email" href="mailto:helpsupport.aventra@gmail.com">helpsupport.aventra@gmail.com</a></p>
-  <p>We aim to respond within 2 business days.</p>
+  <p class="response-promise"><span class="dot" aria-hidden="true"></span>We reply within 24 hours</p>
+  <p class="legal-links">Also see the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.</p>
 </div>
 
 <h2>Frequently asked questions</h2>
@@ -47,22 +65,42 @@
 
 <div class="faq-item">
   <h3>How does bank linking work? Is it safe?</h3>
-  <p>Bank linking is optional and handled by Plaid. You enter your bank credentials directly into Plaid's secure interface — your bank password is never entered into or seen by Aventra. The connection is read-only: Aventra can see balances and transactions but can never move your money, initiate payments, or change anything at your bank.</p>
+  <p>Bank linking is optional and handled by Plaid. You enter your bank credentials directly into Plaid's secure interface — your bank password is never entered into or seen by Aventra. The connection is read-only: Aventra can see balances and transactions but can never move your money, initiate payments, or change anything at your bank. The access token for your linked institution is held server-side and never sits on your device.</p>
 </div>
 
 <div class="faq-item">
-  <h3>How do I cancel my Aventra Plus subscription?</h3>
-  <p>Aventra Plus is billed by Apple through your Apple ID. To cancel, open your device's <strong>Settings &rarr; your name &rarr; Subscriptions</strong>, choose Aventra Plus, and turn off auto-renewal. Deleting the app does not cancel a subscription. Refunds are handled by Apple under Apple's refund policies.</p>
+  <h3>How do I unlink a bank account?</h3>
+  <p>Open the linked institution in the app and choose to remove it. Unlinking revokes the Plaid connection and stops any further data from being pulled from that institution.</p>
+</div>
+
+<div class="faq-item">
+  <h3>How do I manage or cancel my Aventra Plus subscription?</h3>
+  <p>Aventra Plus is billed by Apple through your Apple ID. To manage or cancel, open your device's <strong>Settings &rarr; your name &rarr; Subscriptions</strong>, choose Aventra Plus, and adjust or turn off auto-renewal. Deleting the app does not cancel a subscription. Refunds are handled by Apple under Apple's refund policies.</p>
 </div>
 
 <div class="faq-item">
   <h3>How do I delete my account and data?</h3>
-  <p>In the app, go to the <strong>You</strong> tab and choose <strong>"Delete my account &amp; data."</strong> This permanently removes your account and associated data, both on your device and on our servers. If you've linked a bank, unlinking an institution also revokes the Plaid connection and deletes the data from that institution.</p>
+  <p>In the app, go to the <strong>You</strong> tab and choose <strong>"Delete my account &amp; data."</strong> This permanently removes your account and associated data, both on your device and on our servers. If you've linked a bank, unlinking it also revokes the Plaid connection and deletes the data pulled from that institution.</p>
 </div>
 
 <div class="faq-item">
   <h3>Where is my financial data stored?</h3>
-  <p>By default, your budgets, goals, check-ins, and history live on your device. We don't sell your data, there are no ads, and we don't track you across other apps. See the <a href="privacy.html">Privacy Policy</a> for the full details.</p>
+  <p>By default, your budgets, goals, check-ins, and history live on your device. See the <a href="privacy.html">Privacy Policy</a> for the full details on what's stored where.</p>
+</div>
+
+<div class="faq-item">
+  <h3>Does Aventra sell my data?</h3>
+  <p>No. We never sell your personal information, and we don't use it for advertising. The app contains no third-party ad networks and no ad tracking, and we don't track you across other companies' apps or websites.</p>
+</div>
+
+<div class="faq-item">
+  <h3>What is my companion, and how does it work?</h3>
+  <p>Your companion is a friendly presence that grows alongside your money habits — daily check-ins, savings streaks, and small wins feed its habitat over time. It's meant to make paying attention to your money feel lighter, not to grade or shame you for a rough week.</p>
+</div>
+
+<div class="faq-item">
+  <h3>Can I control which notifications I get?</h3>
+  <p>Yes. Notifications are opt-in and generated on your device from your own in-app data. You can choose exactly which nudges you receive in the app's notification settings, or turn them off entirely in your device's Settings.</p>
 </div>
 
 <div class="faq-item">

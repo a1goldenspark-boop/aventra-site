@@ -1,0 +1,6 @@
+# NOTE: sitemap URL below uses the placeholder domain https://a1goldenspark-boop.github.io/aventra-site/
+# Update to the real deployed URL once live if the aventra.app domain isn't attached yet.
+User-agent: *
+Allow: /
+
+Sitemap: https://a1goldenspark-boop.github.io/aventra-site/sitemap.xml
